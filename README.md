@@ -1,2 +1,2 @@
 # nexus
-Horizon: Ontology-Driven Semantic Data Layer
+Ontology-Driven Semantic Data Layer
